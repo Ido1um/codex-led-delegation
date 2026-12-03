@@ -4,9 +4,9 @@
 
 ![Codex 主控多 Agent 分工流程图（横版）](docs/workflow-landscape.jpg)
 
-[横版原图](docs/workflow-landscape.jpg) · [竖版原图](docs/workflow-portrait.jpg) · [文字流程与 Mermaid 源码](skills/codex-led-delegation/references/flowchart.md)
+[横版原图](docs/workflow-landscape.jpg) · [文字流程与 Mermaid 源码](skills/codex-led-delegation/references/flowchart.md)
 
-两张流程图由 Gemini 绘制。可执行的分工规则以 [SKILL.md](skills/codex-led-delegation/SKILL.md) 和[调用与交接](skills/codex-led-delegation/references/dispatch.md)为准。
+流程图由 Gemini 绘制。可执行的分工规则以 [SKILL.md](skills/codex-led-delegation/SKILL.md) 和[调用与交接](skills/codex-led-delegation/references/dispatch.md)为准。
 
 ## 使用方式
 
